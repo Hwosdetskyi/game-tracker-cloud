@@ -10,7 +10,7 @@ Fullstack web application for tracking video games, play status, and personal no
 ## Tech Stack
 - **Frontend:** HTML, CSS, JavaScript / React
 - **Backend:** PHP
-- **Database:** <!-- наприклад: PostgreSQL / MySQL / SQLite -->
+- **Database:** MySQL / MariaDB
 - **Tools:** Git, GitHub, Docker
 
 ## Database & SQL
